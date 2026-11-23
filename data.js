@@ -22,10 +22,216 @@ const MONTHLY_GROUPS = [
     isCurrent: true,
     monthLabel: 'November 2026',
     editionTag: 'Sports · Entertainment · IP · Capital',
-    publishedDate: '2026-11-15',
-    dateRange: 'November 2 – 15, 2026',
-    introLine: 'Week one of November: Mark Walter shopped his Cadillac F1 team for about $3 billion as Fenway Sports Group circled, a Bezos-backed group gained a path to full control of Liverpool and the Dumonts took 69% of the Mavericks, while Team USA sought outside investors for its commercial arm, Gotham FC raised $100 million at a record $350 million valuation, the NFL and TMRW Sports unveiled Premier Flag, LIV Golf began winding down, The CW targeted TNT Sports rights, MLB raised its salary cap offer, American Express took its NBA and WNBA deal global, WNBA Finals Game 7 set a playoff viewership record, Sportfive bought 4sports Hockey, Eternal Fan pitched stadium memorials as a sponsorship category and Cristiano Ronaldo retired from Portugal duty, while Fox closed its $22 billion Roku deal, touring lifted third-quarter results at Live Nation, Hybe and MSG Entertainment, Disney planned several thousand layoffs and expanded its WWE partnership, and Justin Timberlake set a docuseries at Apple TV. Week two brought a 24-team College Football Playoff backed by a reported $1.7 billion ESPN deal, MotoGP\'s move to ESPN, Disney and Skydance weighing Ligue 1 bids and the WTA taking its media rights in-house, PGA Tour sponsorships above $1 billion as LIV Golf filed to liquidate, a 23% jump in NHL team values, RedBird\'s Milan Sports & Entertainment under Brett Yormark alongside Antoine Arnault at Paris FC and Josh Hart at Napoli Basket, CF Montréal and Otro\'s Alpine stake up for sale as Tom Brady left Birmingham City, Polymarket\'s $1.8 billion run rate and a $2 billion digital pack-rip market, flat MLS attendance and $19.2 million in Canadian sport-integrity funding, while Skydance set out its savings plan and an HBO Max-Paramount+ bundle, NFL teams bet on covered stadiums for year-round events, and Darth Vader\'s lightsaber sold for a record $4.875 million.',
+    publishedDate: '2026-11-22',
+    dateRange: 'November 2 – 22, 2026',
+    introLine: 'Week one of November: Mark Walter shopped his Cadillac F1 team for about $3 billion as Fenway Sports Group circled, a Bezos-backed group gained a path to full control of Liverpool and the Dumonts took 69% of the Mavericks, while Team USA sought outside investors for its commercial arm, Gotham FC raised $100 million at a record $350 million valuation, the NFL and TMRW Sports unveiled Premier Flag, LIV Golf began winding down, The CW targeted TNT Sports rights, MLB raised its salary cap offer, American Express took its NBA and WNBA deal global, WNBA Finals Game 7 set a playoff viewership record, Sportfive bought 4sports Hockey, Eternal Fan pitched stadium memorials as a sponsorship category and Cristiano Ronaldo retired from Portugal duty, while Fox closed its $22 billion Roku deal, touring lifted third-quarter results at Live Nation, Hybe and MSG Entertainment, Disney planned several thousand layoffs and expanded its WWE partnership, and Justin Timberlake set a docuseries at Apple TV. Week two brought a 24-team College Football Playoff backed by a reported $1.7 billion ESPN deal, MotoGP\'s move to ESPN, Disney and Skydance weighing Ligue 1 bids and the WTA taking its media rights in-house, PGA Tour sponsorships above $1 billion as LIV Golf filed to liquidate, a 23% jump in NHL team values, RedBird\'s Milan Sports & Entertainment under Brett Yormark alongside Antoine Arnault at Paris FC and Josh Hart at Napoli Basket, CF Montréal and Otro\'s Alpine stake up for sale as Tom Brady left Birmingham City, Polymarket\'s $1.8 billion run rate and a $2 billion digital pack-rip market, flat MLS attendance and $19.2 million in Canadian sport-integrity funding, while Skydance set out its savings plan and an HBO Max-Paramount+ bundle, NFL teams bet on covered stadiums for year-round events, and Darth Vader\'s lightsaber sold for a record $4.875 million. Week three put the Sparks near a record $705 million sale as the Earthquakes changed hands at $625 million and Ares bought into KKR, Forbes valued F1 teams at an average $5.2 billion, Partners Group bought Rawlings, FIFA\'s $1.5 billion World Cup rights push lost NBCUniversal, NASCAR ratings hit a record low, MLB owners demanded a salary cap ahead of a lockout, the Pacers took game-worn memorabilia global and Nike laid out its Full Stride Ahead plan, while GTA VI posted $3.79 billion in day-one sales, Disney grew revenue 16% and confirmed more layoffs, Skydance merged its Warner Bros. and Paramount TV studios, Vivid Seats handed lenders 80% of its stock as StubHub tracked fandom-driven demand, Taco Bell launched its own golf event with Kevin Hart and Roku ordered a Harlem Globetrotters centennial special.',
     issues: [
+
+      // WEEK 3
+      {
+        slug: 'week-3-november-2026',
+        issueNumber: '3',
+        weekLabel: 'Week 3',
+        dateRange: 'November 16 – 22, 2026',
+        publishedDate: '2026-11-22',
+        issueTitle: 'Week 3 — November 2026',
+        editionTag: 'Sports · Entertainment · IP · Capital',
+        introLine: 'Buyers paid record multiples for scarce teams — the Sparks at about 23 times revenue, F1 teams at an average $5.2 billion, KKR at $1.78 billion — while businesses selling audiences and tickets felt the squeeze, from NASCAR\'s record-low ratings and FIFA\'s thinning bidder field to Vivid Seats handing lenders 80% of its stock, and Disney and Skydance cut costs and merged studios.',
+        shareText: 'The Sparks near a record $705M sale, F1 team values jump 47%, Partners Group buys Rawlings, FIFA\'s $1.5B rights push thins out, NASCAR ratings hit a record low, MLB heads for a lockout, GTA VI posts $3.79B on day one, Disney confirms more layoffs and Skydance merges its TV studios — Week 3 November · Fillip.',
+        coreSignal: 'Scarcity set the prices this week. The Sparks drew $705 million, about 23 times revenue, Forbes valued F1 teams at an average of 10.3 times revenue, and a KKR stake priced the franchise at $1.78 billion. Where buyers could get more of the same, money was harder to find: NBCUniversal left FIFA\'s 2030 rights race, NASCAR viewership hit a record low two years into a $7.7 billion deal, and Vivid Seats handed lenders 80% of its stock. Companies with plenty of content, Disney and Skydance among them, spent the week cutting costs and merging operations.',
+        ecosystemNews: [],
+        stories: [
+          {
+            order: 1,
+            tag: 'Ownership',
+            section: 'sports',
+            accentText: '$705M',
+            headline: 'Sparks Near Record $705M Sale Amid Earthquakes, KKR Deals',
+            emailSummary: 'Private equity billionaire <strong>José E. Feliciano</strong> and his wife <strong>Kwanza Jones</strong>, who bought the Padres for $3.9 billion in August, are near a deal to buy the <strong>Los Angeles Sparks</strong> from Mark Walter for <strong>$705 million</strong>. That would more than double the WNBA record of $300 million paid for the Connecticut Sun earlier this year, at roughly 23 times revenue, above the Lakers\' 20x. Alden Global co-founder <strong>Heath Freeman</strong> is buying the <strong>San Jose Earthquakes</strong> and PayPal Park from John Fisher at a reported $625 million enterprise value, and <strong>Ares Management</strong> is buying 22.5% of IPL\'s <strong>Kolkata Knight Riders</strong> for about $400 million, valuing the team at $1.78 billion, pending BCCI approval.',
+            whyItMatters: 'Team prices are being set at revenue multiples above the major men\'s leagues, as sellers under pressure, like Walter, and long-time owners, like Fisher, meet buyers with private capital.',
+            signalText: 'José Feliciano and Kwanza Jones are near a $705 million deal for the Los Angeles Sparks.',
+            sources: [
+              { sourceName: 'Sportico', sourceUrl: 'https://www.sportico.com/business/team-sales/2026/wnba-los-angeles-sparks-sale-feliciano-jones-1234958926/' },
+              { sourceName: 'Front Office Sports', sourceUrl: 'https://frontofficesports.com/article/as-owner-john-fisher-exits-mls-with-625m-earthquakes-deal/' },
+              { sourceName: 'SportsAdda', sourceUrl: 'https://www.sportsadda.asia/cricket/news/ares-was-part-of-the-group-that-beat-kkrs-owners-to-trent-rockets-and-now-it-is-buying-22-5-of-kkr-for-400-million/' }
+            ],
+            publishedDate: '2026-11-19'
+          },
+          {
+            order: 2,
+            tag: 'Valuation',
+            section: 'sports',
+            accentText: '$9.5B',
+            headline: 'Ferrari Leads F1 Team Values At $9.5B, Average Up 47%',
+            emailSummary: 'Forbes values the 11 <strong>Formula 1</strong> teams at an average of <strong>$5.2 billion</strong>, up 47% from 2025, led by <strong>Ferrari</strong> at $9.5 billion and <strong>Mercedes</strong> at $9.2 billion, up 53% a year after Toto Wolff sold a minority stake at about $6 billion. <strong>Haas</strong> grew fastest, up 87% to $2.8 billion, and first-year entrant Cadillac is valued at $3 billion. Teams now trade at 10.3 times revenue on average, up from 2.3x seven years ago, and Mercedes and McLaren expect to pass $1 billion in revenue in 2026.',
+            whyItMatters: 'The 2021 cost cap turned F1 teams into profit-making assets, and with the grid fixed at 11 teams, their revenue multiples are now closing in on the NFL and NBA.',
+            signalText: 'Forbes valued Ferrari at $9.5 billion, the most valuable Formula 1 team.',
+            sourceName: 'Forbes',
+            sourceUrl: 'https://www.forbes.com/sites/brettknight/2026/11/20/most-valuable-formula-1-teams-2026-valuations-rev-up-in-new-era-of-profitability/',
+            publishedDate: '2026-11-20'
+          },
+          {
+            order: 3,
+            tag: 'Private Equity',
+            section: 'sports',
+            accentText: '$186B AUM',
+            headline: 'Partners Group Buys MLB\'s Official Baseball Supplier Rawlings',
+            emailSummary: 'Swiss private-markets firm <strong>Partners Group</strong>, with $186 billion in assets under management, is buying <strong>Rawlings Sporting Goods</strong>, MLB\'s official baseball supplier, on undisclosed terms. <strong>MLB</strong> and existing shareholders will keep a meaningful stake. MLB and Seidler Equity Partners bought Rawlings from Newell Brands in 2018 for about $395 million, and summer reports said a sale could value it at up to $2 billion. Partners Group bought talent agency Sports Entertainment Group in September.',
+            whyItMatters: 'Private equity is buying the suppliers and service businesses around leagues, not just teams, with the league itself staying invested.',
+            signalText: 'Partners Group agreed to buy Rawlings, MLB\'s official baseball supplier.',
+            sourceName: 'Front Office Sports',
+            sourceUrl: 'https://frontofficesports.com/article/swiss-pe-firm-buys-mlbs-official-baseball-supplier-rawlings/',
+            publishedDate: '2026-11-19'
+          },
+          {
+            order: 4,
+            tag: 'Media Rights',
+            section: 'sports',
+            accentText: '$1.5B',
+            headline: 'FIFA Seeks $1.5B For U.S. World Cup Rights As Bidders Exit',
+            emailSummary: '<strong>FIFA</strong> is seeking more than <strong>$1.5 billion</strong> for U.S. rights to the 2030 men\'s World Cup and a similar amount for 2034, but <strong>NBCUniversal</strong> is not bidding for NBC or Telemundo, following ESPN, CBS Sports, Skydance, Apple and YouTube out of the race. That leaves <strong>Fox</strong> and <strong>Netflix</strong> as the leading English-language candidates, with Univision likely key in Spanish and Amazon bidding separately. For comparison, Fox and Telemundo paid a combined $1.285 billion for 2026, a home tournament in U.S. time zones, while 2030 will be played mostly in Morocco, Portugal and Spain.',
+            whyItMatters: 'FIFA is asking for more than it got for 2026 for a tournament played outside U.S. primetime, with fewer buyers competing for it.',
+            signalText: 'NBCUniversal is not bidding for U.S. rights to the 2030 World Cup.',
+            sourceName: 'Front Office Sports',
+            sourceUrl: 'https://frontofficesports.com/article/fifas-1-5b-world-cup-rights-push-faces-shrinking-field/',
+            publishedDate: '2026-11-20'
+          },
+          {
+            order: 5,
+            tag: 'Media Rights',
+            section: 'sports',
+            accentText: '2.42M viewers',
+            headline: 'NASCAR Cup Viewership Hits Record Low Under $7.7B Rights Deals',
+            emailSummary: '<strong>NASCAR Cup Series</strong> races averaged <strong>2.42 million</strong> viewers in 2026 across Fox, Amazon Prime Video, TNT Sports and NBC, down 2% from 2025 and 20% from four years earlier. The Nov. 8 finale at Homestead-Miami drew 2.47 million on NBC, the least-watched Cup finale on record. The sport is in the second year of seven-year rights deals worth <strong>$7.7 billion</strong>, and Amazon\'s races drew a median viewer age of 57.7, more than five years younger than its linear TV audience.',
+            whyItMatters: 'NASCAR\'s media partners are paying more for a shrinking audience, putting pressure on the sport to show value through younger streaming viewers.',
+            signalText: 'NASCAR Cup Series viewership averaged 2.42 million in 2026, down 2%.',
+            sourceName: 'Front Office Sports',
+            sourceUrl: 'https://frontofficesports.com/article/nascar-cup-series-ratings-hit-record-low-amid-new-media-deals/',
+            publishedDate: '2026-11-17'
+          },
+          {
+            order: 6,
+            tag: 'Labor',
+            section: 'sports',
+            accentText: 'Salary cap',
+            headline: 'MLB Owners Insist On Salary Cap As December Lockout Looms',
+            emailSummary: '<strong>MLB</strong> owners met in New York ahead of the collective bargaining agreement\'s expiration in early December, with a lockout expected. Commissioner <strong>Rob Manfred</strong> said owners will not ratify a deal without a <strong>salary cap</strong>, which the players\' association is expected to reject. MLB has not lost games to a labor dispute since the 1994 strike.',
+            whyItMatters: 'A salary cap would change how every MLB team budgets payroll, and a prolonged lockout puts the 2027 season\'s start and its revenue at risk.',
+            signalText: 'Rob Manfred said MLB owners will not ratify a deal without a salary cap.',
+            sourceName: 'Yahoo Sports',
+            sourceUrl: 'https://sports.yahoo.com/articles/2026-owners-meetings-recap-120000136.html',
+            publishedDate: '2026-11-20'
+          },
+          {
+            order: 7,
+            tag: 'Memorabilia',
+            section: 'sports',
+            accentText: '57 countries',
+            headline: 'Pacers, Fever Launch Global Game-Worn Memorabilia Auctions With MatchWornShirt',
+            emailSummary: '<strong>Pacers Sports & Entertainment</strong> signed a multi-year partnership with <strong>MatchWornShirt</strong> to auction game-worn items from the Pacers, the Indiana Fever and Gainbridge Fieldhouse to fans worldwide. Pacers auctions start this month, and Fever auctions launch in the 2027 WNBA season. PS&E also becomes a strategic advisor to MatchWornShirt, whose platform covers more than 450 teams. More than 75% of Fever fans live outside Indiana, according to the release.',
+            whyItMatters: 'Teams are turning game-worn gear into a direct revenue stream sold to fans outside their home market.',
+            signalText: 'Pacers Sports & Entertainment signed a multi-year memorabilia auction deal with MatchWornShirt.',
+            sourceName: 'Indiana Pacers',
+            sourceUrl: 'https://www.nba.com/pacers/news/pacers-sports-entertainment-and-matchwornshirt-announce-first-of-its-kindpartnership-to-offer-nba-and-wnba-game-worn-memorabilia-to-fans-worldwide',
+            publishedDate: '2026-11-17'
+          },
+          {
+            order: 8,
+            tag: 'Sports Business',
+            section: 'sports',
+            accentText: '3 brands',
+            headline: 'Nike Unveils "Full Stride Ahead" Strategy At 2026 Investor Day',
+            emailSummary: '<strong>Nike</strong> held its 2026 Investor Day at its Beaverton, Oregon campus to present <strong>"Full Stride Ahead"</strong>, a strategy it says is designed to get closer to athletes and focus resources on its biggest long-term growth opportunities. The plan organizes Nike, Jordan and Converse into two categories, Performance Sports and Sportswear. Speakers included CEO <strong>Elliott Hill</strong>, CFO Dave Denton and Indiana Fever guard <strong>Caitlin Clark</strong>.',
+            whyItMatters: 'Nike is reorganizing around sport categories and athletes as it works to restart growth across its three brands.',
+            signalText: 'Nike presented its "Full Stride Ahead" strategy at its 2026 Investor Day.',
+            sourceName: 'Complex via Yahoo Finance',
+            sourceUrl: 'https://finance.yahoo.com/markets/stocks/articles/nike-investor-day-2026-everything-165011968.html',
+            publishedDate: '2026-11-22'
+          },
+          {
+            order: 9,
+            tag: 'Gaming',
+            section: 'entertainment',
+            accentText: '$3.79B',
+            headline: 'GTA VI Posts $3.79B In Day-One Sales, Take-Two Says',
+            emailSummary: '<strong>Rockstar Games</strong> and parent <strong>Take-Two Interactive</strong> said <strong>Grand Theft Auto VI</strong> generated <strong>$3.79 billion</strong> in day-one retail sales, which the company calls the biggest entertainment launch in history across any medium. The game sold <strong>32.5 million</strong> units before release and holds a Metacritic score of 99. The sales figure is a company estimate through the end of Nov. 19.',
+            whyItMatters: 'A single game outsold any film or album launch on day one, putting interactive IP at the top of entertainment\'s revenue charts.',
+            signalText: 'Take-Two said GTA VI generated $3.79 billion in day-one retail sales.',
+            sourceName: 'Take-Two Interactive',
+            sourceUrl: 'https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records',
+            publishedDate: '2026-11-20'
+          },
+          {
+            order: 10,
+            tag: 'Earnings',
+            section: 'entertainment',
+            accentText: '$25.95B',
+            headline: 'Disney Revenue Rises 16% As It Confirms More Layoffs',
+            emailSummary: '<strong>Disney</strong> reported fiscal fourth-quarter revenue up 16% to <strong>$25.95 billion</strong> and adjusted EPS of $1.77, with full-year revenue of $102.34 billion, and raised its dividend 33% to $2 a share. It is targeting about <strong>$3 billion</strong> in annual operating savings by fiscal 2029. Disney recorded <strong>$392 million</strong> in severance charges in fiscal 2026, including $212 million in the fourth quarter, and CFO <strong>Hugh Johnston</strong> said, "We do expect more layoffs." Disney+ and Hulu will merge into one app starting in December.',
+            whyItMatters: 'Disney is cutting costs while profits grow, putting most of the savings into streaming, parks and cruises instead of easing them to protect margins.',
+            signalText: 'Disney recorded $392 million in severance charges in fiscal 2026.',
+            sources: [
+              { sourceName: 'Zacks via Yahoo Finance', sourceUrl: 'https://finance.yahoo.com/markets/stocks/articles/disney-q4-earnings-beat-estimates-142800472.html' },
+              { sourceName: 'TheStreet', sourceUrl: 'https://www.thestreet.com/employment/walt-disney-company-more-layoffs-392-million-dollars-severance-costs' }
+            ],
+            publishedDate: '2026-11-18'
+          },
+          {
+            order: 11,
+            tag: 'M&A',
+            section: 'entertainment',
+            accentText: 'Early 2027',
+            headline: 'Skydance Merges Warner Bros. And Paramount TV Studios Into One',
+            emailSummary: '<strong>Skydance</strong> will combine Warner Bros. Television Group and Paramount Television Studios into <strong>Warner Bros. Television Studios</strong>, launching in early 2027. <strong>Channing Dungey</strong> and <strong>Matt Thunell</strong> will serve as presidents, reporting to Skydance TV co-chair George Cheeks, and the new studio will sit alongside CBS Studios. The move comes nearly two months after the $110 billion acquisition of Warner Bros. Discovery closed.',
+            whyItMatters: 'Merging the two studios cuts overlapping costs and gives Skydance one larger supplier for its own platforms and outside buyers.',
+            signalText: 'Skydance will combine Warner Bros. and Paramount\'s TV studios in early 2027.',
+            sourceName: 'KYMA',
+            sourceUrl: 'https://kyma.com/play/entertainment/2026/11/20/skydance-to-combine-warner-bros-and-paramounts-tv-studios/',
+            publishedDate: '2026-11-20'
+          },
+          {
+            order: 12,
+            tag: 'Live Events',
+            section: 'entertainment',
+            accentText: '80%',
+            headline: 'Vivid Seats Hands Lenders 80% As StubHub Tracks Fandom Demand',
+            emailSummary: '<strong>Vivid Seats</strong> agreed a recapitalization that cuts about <strong>$232 million</strong> of its $342 million net debt, adds $60 million in new financing and extends term loans to 2032, with lenders taking about <strong>80%</strong> of its common stock. The company\'s market cap is about $29 million, against nearly $2 billion at its 2021 IPO. Rival <strong>StubHub</strong>\'s year-end report found Latin music\'s share of U.S. concert demand rose more than 50% in the 30 days after Bad Bunny\'s Super Bowl show, and women\'s sports demand has grown nearly sixfold since 2019.',
+            whyItMatters: 'Demand for live events is still growing, but the secondary ticketing market has room for fewer large players.',
+            signalText: 'Vivid Seats lenders will take about 80% of its common stock.',
+            sources: [
+              { sourceName: 'Front Office Sports', sourceUrl: 'https://frontofficesports.com/article/vivid-seats-hands-lenders-80-percent-stock-232m-debt-deal/' },
+              { sourceName: 'Kazi Magazine', sourceUrl: 'https://kazimagazine.com/news/stubhub-2026-trend-report' }
+            ],
+            publishedDate: '2026-11-19'
+          },
+          {
+            order: 13,
+            tag: 'Brand Content',
+            section: 'entertainment',
+            accentText: '9 holes',
+            headline: 'Taco Bell Launches Its Own Golf Event Hosted By Kevin Hart',
+            emailSummary: '<strong>Taco Bell</strong> created the <strong>Live Más Open</strong>, a nine-hole celebrity golf tournament hosted by <strong>Kevin Hart</strong> and played in Laguna Beach on Nov. 2, streaming on <strong>Peacock</strong> on Nov. 20 and airing on Golf Channel. The program carries no traditional advertising and features Taco Bell menu items made only for the event. Chief marketing officer <strong>Luis Restrepo</strong> said the company is already considering a second year.',
+            whyItMatters: 'Advertisers are moving budget from buying ads in sports broadcasts to owning the event and the programming outright.',
+            signalText: 'Taco Bell created and owns the Live Más Open golf tournament.',
+            sourceName: 'IMDb',
+            sourceUrl: 'https://www.imdb.com/fr/news/ni66115493/',
+            publishedDate: '2026-11-17'
+          },
+          {
+            order: 14,
+            tag: 'Entertainment & IP',
+            section: 'entertainment',
+            accentText: '148M fans',
+            headline: 'Roku Orders Harlem Globetrotters 100th Anniversary Special With UNINTERRUPTED',
+            emailSummary: '<strong>Roku</strong> and the <strong>Harlem Globetrotters</strong> announced a one-hour documentary special marking the team\'s 100th anniversary, produced with <strong>UNINTERRUPTED</strong>, a label of Fulwell Entertainment, and executive produced by LeBron James and Maverick Carter. It premieres on Roku in early 2027. The Globetrotters have played for more than <strong>148 million</strong> fans across 123 countries and territories.',
+            whyItMatters: 'Legacy sports brands are turning their history into original programming for streaming platforms.',
+            signalText: 'Roku will premiere a Harlem Globetrotters 100th anniversary special in early 2027.',
+            sourceName: 'Roku',
+            sourceUrl: 'https://newsroom.roku.com/news/2026/11/roku-set-to-premiere-harlem-globetrotters-100th-anniversary-/no4wdhv7-1794855599',
+            publishedDate: '2026-11-17'
+          }
+        ]
+      },
 
       // WEEK 2
       {
