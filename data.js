@@ -16,10 +16,176 @@ const PUBLICATION_CONFIG = {
 
 const MONTHLY_GROUPS = [
 
+  // DECEMBER 2026
+  {
+    slug: 'december-2026',
+    isCurrent: true,
+    monthLabel: 'December 2026',
+    editionTag: 'Sports · Entertainment · IP · Capital',
+    publishedDate: '2026-12-06',
+    dateRange: 'November 30 – December 6, 2026',
+    introLine: 'Week one of December: MLB locked out its players over a salary cap, Dallas backed a $3.2 billion downtown Mavericks district as Pittsburgh unveiled a $455 million Steelers renovation and lease plan, Otro Capital bought about 20% of the Miami Grand Prix as Larry Berg began selling his LAFC stake and TGL teams reached $100 million valuations, and the U.S. became the second-largest soccer media rights market, while YouTube took the Oscars global in a $415 million deal, Bad Bunny topped Spotify Wrapped for a record fifth time, Penguin Random House launched PRH Media Group, Advance bought Lindblad Expeditions, Hershey bought BUILT and Audioboom bought Sonoro, Prada renamed its group 1913 Group and Google filed a patent for an AI-made personal TV channel.',
+    issues: [
+
+      // WEEK 1
+      {
+        slug: 'week-1-december-2026',
+        issueNumber: '1',
+        weekLabel: 'Week 1',
+        dateRange: 'November 30 – December 6, 2026',
+        publishedDate: '2026-12-06',
+        issueTitle: 'Week 1 — December 2026',
+        editionTag: 'Sports · Entertainment · IP · Capital',
+        introLine: 'Cities and investors paid to anchor the places where fans gather — a $3.2 billion Mavericks district, a $455 million Steelers renovation and a stake in the Miami Grand Prix — as MLB locked out its players, YouTube took the Oscars global for $415 million, and buyers from Advance to Hershey paid up for brands with loyal audiences.',
+        shareText: 'MLB locks out its players, Dallas backs a $3.2B Mavericks district, Pittsburgh plans a $455M Steelers renovation, Otro buys into the Miami Grand Prix, the U.S. passes Germany in soccer rights, YouTube lands the Oscars for $415M, Bad Bunny tops Wrapped again, PRH launches a production arm, Advance, Hershey and Audioboom make deals, Prada becomes 1913 Group and Google patents an AI TV channel — Week 1 December · Fillip.',
+        coreSignal: 'This week money went to whoever controls where the audience shows up next. Dallas and Pittsburgh committed billions to keep their teams in place, and Otro Capital bought into a race weekend rather than a team. The Oscars left ABC for YouTube, taking less money for a global reach. Penguin Random House and Audioboom moved to own adaptation and creator IP themselves, and Advance and Hershey bought brands with loyal customers. In baseball, owners locked players out over how much of the money they get to keep.',
+        ecosystemNews: [],
+        stories: [
+          {
+            order: 1,
+            tag: 'Labor',
+            section: 'sports',
+            accentText: '10th stoppage',
+            headline: 'MLB Locks Out Players After Deadlock Over Salary Cap',
+            emailSummary: '<strong>MLB</strong> locked out its players when the collective bargaining agreement expired, the <strong>10th work stoppage</strong> in the game\'s history. The owners\' plan has no cap in 2027, then a <strong>salary cap</strong> from 2028 with a $258.2 million ceiling and a $180.2 million floor, plus maximum contract lengths. The <strong>MLBPA</strong> proposed a "competitive integrity tax" on teams that spend less than $150 million on payroll. MLB has about $2.25 billion set aside, the union $415 million in reserves, and spring training opens Feb. 9.',
+            whyItMatters: 'It is the first time since the 1994 strike that MLB owners are pushing for a salary cap, and both sides have reserves to wait out the dispute.',
+            signalText: 'MLB locked out its players after the collective bargaining agreement expired.',
+            sourceName: 'ESPN',
+            sourceUrl: 'https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap',
+            publishedDate: '2026-12-01'
+          },
+          {
+            order: 2,
+            tag: 'Infrastructure',
+            section: 'sports',
+            accentText: '$3.2B',
+            headline: 'Dallas Backs $3.2B Mavericks District, Pittsburgh Unveils $455M Steelers Plan',
+            emailSummary: 'The <strong>Dallas City Council</strong> voted 15-0 to support a proposed <strong>$3.2 billion</strong> downtown arena and entertainment district for the <strong>Mavericks</strong>, with about $2.4 billion from team ownership and an $885 million city contribution. Ownership will cover any cost overruns, and the plan includes a deck over Interstate 30 and a DART rail stop. In Pittsburgh, the Sports and Exhibition Authority and Allegheny County presented a 20-year <strong>Steelers</strong> lease extension with <strong>$455 million</strong> in Acrisure Stadium renovations paid by the team and the state, plus a non-relocation agreement.',
+            whyItMatters: 'Both deals keep teams in their current cities by tying public money to development districts and limits on taxpayer risk, rather than funding team operations.',
+            signalText: 'Dallas City Council voted 15-0 to support a $3.2 billion downtown Mavericks arena district.',
+            sources: [
+              { sourceName: 'NBA.com', sourceUrl: 'https://www.nba.com/mavs/news/mavs-chart-transformational-future-in-the-heart-of-downtown-dallas' },
+              { sourceName: 'Sports Business Journal', sourceUrl: 'https://www.sportsbusinessjournal.com/Articles/2026/12/03/pittsburgh-allegheny-county-unveil-plans-for-455m-acrisure-stadium-renovation-and-steelers-lease-extension/' }
+            ],
+            publishedDate: '2026-12-02'
+          },
+          {
+            order: 3,
+            tag: 'Ownership',
+            section: 'sports',
+            accentText: '20%',
+            headline: 'Miami Grand Prix, LAFC And TGL Teams Draw Minority Investors',
+            emailSummary: '<strong>Otro Capital</strong>, which owns 24% of Alpine, bought a minority stake of about <strong>20%</strong> in the <strong>Miami Grand Prix</strong>, the race\'s first outside investor; terms were not disclosed and the money will fund a larger Paddock Club in 2027. Incoming MLS commissioner <strong>Larry Berg</strong> agreed to sell about 1% of his <strong>LAFC</strong> equity at a <strong>$1.4 billion</strong> valuation to the founders of Marquez Brothers International, maker of El Mexicano. In golf, several <strong>TGL</strong> teams have sold minority stakes at around $100 million, as Motor City Golf Club becomes the league\'s first expansion team.',
+            whyItMatters: 'Minority deals are setting reference prices for assets that rarely trade, from a single F1 race to a new golf league.',
+            signalText: 'Otro Capital bought a minority stake of about 20% in the Miami Grand Prix.',
+            sources: [
+              { sourceName: 'F1 Chronicle', sourceUrl: 'https://finance.yahoo.com/media-advertising/articles/miami-grand-prix-sells-20-121437795.html' },
+              { sourceName: 'Sportico', sourceUrl: 'https://www.sportico.com/business/team-sales/2026/larry-berg-lafc-stake-sale-valuation-1234959974/' },
+              { sourceName: 'Front Office Sports', sourceUrl: 'https://sports.yahoo.com/golf/articles/tgl-eyes-further-expansion-teams-200932752.html' }
+            ],
+            publishedDate: '2026-12-03'
+          },
+          {
+            order: 4,
+            tag: 'Media Rights',
+            section: 'sports',
+            accentText: '$2.3B',
+            headline: 'U.S. Passes Germany As Second-Largest Soccer Media Rights Market',
+            emailSummary: 'U.S. spending on soccer media rights reached <strong>$2.3 billion</strong> in 2026, behind only the U.K. at $3.4 billion and ahead of Germany at $2.2 billion, according to <strong>Ampere Analysis</strong>. Fox and Telemundo spent nearly $900 million combined on U.S. rights to the 2026 <strong>World Cup</strong>. U.S. spending on major club competitions, including MLS, the NWSL, Europe\'s big five leagues and UEFA, rose more than 150% between 2018 and 2026, while European spending stayed largely flat.',
+            whyItMatters: 'European leagues facing flat home markets now have a larger U.S. buyer base to sell their international rights to.',
+            signalText: 'U.S. soccer media rights spending reached $2.3 billion in 2026, second only to the U.K.',
+            sourceName: 'The Hollywood Reporter',
+            sourceUrl: 'https://www.hollywoodreporter.com/business/business-news/us-beats-germany-second-soccer-media-rights-market-world-cup-1236764706/',
+            publishedDate: '2026-11-30'
+          },
+          {
+            order: 5,
+            tag: 'Media Rights',
+            section: 'entertainment',
+            accentText: '$415M',
+            headline: 'YouTube To Stream Oscars Globally From 2029 In $415M Deal',
+            emailSummary: '<strong>Google</strong> will pay the <strong>Academy</strong> $83 million a year from 2029 to 2033, a total of <strong>$415 million</strong>, to stream the Oscars worldwide on <strong>YouTube</strong>, according to filings with the Municipal Securities Rulemaking Board. The deal ends <strong>ABC</strong>\'s run as the Oscars broadcaster, which dates to 1976; ABC pays $145 million in 2027 and $149.3 million in 2028 for U.S. rights alone. The show will be free on YouTube, Google sells the ads, and the Academy keeps sponsorships in non-competing categories, worth about $50 million over five years, per Variety.',
+            whyItMatters: 'The Academy accepted less money per year than ABC pays for the U.S. alone in exchange for a free global audience on YouTube.',
+            signalText: 'Google will pay the Academy $83 million a year to stream the Oscars from 2029.',
+            sourceName: 'The Independent',
+            sourceUrl: 'https://www.independent.co.uk/arts-entertainment/films/news/youtube-oscars-streaming-deal-2029-b3096682.html',
+            publishedDate: '2026-12-04'
+          },
+          {
+            order: 6,
+            tag: 'Music',
+            section: 'entertainment',
+            accentText: '19.5B streams',
+            headline: 'Bad Bunny Tops Spotify Wrapped For A Record Fifth Time',
+            emailSummary: '<strong>Spotify</strong>\'s 2026 Wrapped named <strong>Bad Bunny</strong> its Global Top Artist for a record fifth time, with more than <strong>19.5 billion</strong> streams this year, and his album "DeBÍ TiRAR MáS FOToS" was the most-streamed globally with more than 5 billion. Nearly 40% of his streams came from countries where Spanish is not the main language. <strong>KATSEYE</strong> was named the first Global Breakthrough Artist, <strong>Max Martin</strong> topped the new songwriter and producer lists, and The Joe Rogan Experience was the top podcast for a seventh year. More than 788 million people listened on Spotify in 2026.',
+            whyItMatters: 'A Spanish-language catalog is now Spotify\'s biggest global draw, with a growing share of its streams coming from outside Spanish-speaking markets.',
+            signalText: 'Bad Bunny was Spotify\'s most-streamed artist globally for a fifth time, with 19.5 billion streams.',
+            sourceName: 'Spotify Newsroom',
+            sourceUrl: 'https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/',
+            publishedDate: '2026-12-02'
+          },
+          {
+            order: 7,
+            tag: 'IP',
+            section: 'entertainment',
+            headline: 'Penguin Random House Launches PRH Media Group For Screen Adaptations',
+            emailSummary: '<strong>Penguin Random House</strong> launched <strong>PRH Media Group</strong>, an in-house production company that will adapt the publisher\'s books for film, television, digital media and theater. It is led by president <strong>Stephen Christy</strong>, who started BOOM! Studios\' film and TV business, with Mette Norkjaer as vice president of development, and is based in Los Angeles. PRH Media signed with <strong>Range Media Partners</strong> to package adaptations, with access to Range Studios, Range Select and Range Games.',
+            whyItMatters: 'The world\'s largest trade publisher is taking adaptation in-house instead of only selling rights to studios, which lets it keep more of the value of its catalog.',
+            signalText: 'Penguin Random House launched an in-house production company, PRH Media Group, based in Los Angeles.',
+            sourceName: 'The Hollywood Reporter',
+            sourceUrl: 'https://www.hollywoodreporter.com/business/business-news/penguin-random-house-launches-in-house-production-company-exclusive-1236768259/',
+            publishedDate: '2026-12-03'
+          },
+          {
+            order: 8,
+            tag: 'M&A',
+            section: 'entertainment',
+            accentText: '$3.2B',
+            headline: 'Advance Buys Lindblad, Hershey Buys BUILT, Audioboom Buys Sonoro',
+            emailSummary: '<strong>Advance</strong>, the parent of Condé Nast, agreed to buy cruise operator <strong>Lindblad Expeditions</strong> for <strong>$3.2 billion</strong> in cash; Lindblad hosts about 60,000 guests a year across eight brands, including National Geographic-Lindblad, and the deal is expected to close in spring 2027. <strong>Hershey</strong> agreed to buy protein-bar maker <strong>BUILT Brands</strong> for $2.8 billion in cash plus up to $400 million in contingent payments; BUILT expects about $500 million in 2026 net sales. <strong>Audioboom</strong> acquired <strong>Sonoro</strong>, a Spanish-language podcast network with 65 million monthly downloads and a Mexico City production hub, for undisclosed terms.',
+            whyItMatters: 'Each buyer paid for a brand with an established, loyal audience — travelers, snackers or podcast listeners — instead of building one itself.',
+            signalText: 'Advance, Condé Nast\'s parent, agreed to buy Lindblad Expeditions for $3.2 billion in cash.',
+            sources: [
+              { sourceName: 'Blooloop', sourceUrl: 'https://blooloop.com/news/lindblad-conde-nast-advance-acquisition' },
+              { sourceName: 'The Hershey Company', sourceUrl: 'https://www.thehersheycompany.com/en_us/home/newsroom/press-release/2026-12-03-The-Hershey-Company-Announces-Intent-to-Acquire-BUILT-Brands.html' },
+              { sourceName: 'PR Newswire', sourceUrl: 'https://www.prnewswire.com/news-releases/audioboom-announces-acquisition-of-sonoro-global-media-corp-the-leading-spanish-language-podcast-network-302952960.html' }
+            ],
+            publishedDate: '2026-12-03'
+          },
+          {
+            order: 9,
+            tag: 'Brands',
+            section: 'entertainment',
+            accentText: '€8B target',
+            headline: 'Prada Renames Its Group 1913 Group After Versace Acquisition',
+            emailSummary: '<strong>Prada</strong> is renaming its holding company <strong>1913 Group</strong>, after the year Fratelli Prada was founded in Milan, to reflect a wider portfolio following its acquisition of <strong>Versace</strong>, completed in December 2025. The group also owns Miu Miu, Church\'s, Car Shoe, Marchesi 1824 and Luna Rossa, and the Prada brand name is not changing. Versace contributed €441 million of €4.541 billion in group net revenue in the first nine months of 2026, and management targets <strong>€8 billion</strong> in revenue over the medium term.',
+            whyItMatters: 'Separating the group name from its main brand presents the company as a multi-brand house, as Versace adds a second large label to the portfolio.',
+            signalText: 'Prada is renaming its holding company 1913 Group; the Prada brand name stays.',
+            sourceName: 'CNBC',
+            sourceUrl: 'https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html',
+            publishedDate: '2026-12-01'
+          },
+          {
+            order: 10,
+            tag: 'AI',
+            section: 'entertainment',
+            headline: 'Google Patent Filing Describes AI-Generated TV Channel Built Around You',
+            emailSummary: '<strong>Google</strong> filed a patent application, "Creating a Channel of Video Experiences Tailored to a User," for a <strong>My Channel</strong> feature that would use a large language model to generate new videos for each viewer. Prompts would be built from viewing preferences, device context such as IP address, language and GPS, and demographic data, and the system could cast the viewer through an avatar and voice built from their photos. An ad stitcher could insert ads into each video. The examiner has issued a final rejection, which Google can amend or appeal, and no product is named.',
+            whyItMatters: 'The filing describes a TV app that generates a new video for each viewer rather than recommending existing titles, with ads inserted directly into those videos.',
+            signalText: 'Google filed a patent application for an AI-generated, personalized TV channel.',
+            sourceName: 'Patentlyze',
+            sourceUrl: 'https://patentlyze.com/patent/google-ai-made-tv-channel-built-around-you/',
+            publishedDate: '2026-12-01'
+          }
+        ]
+      }
+    ]
+  },
+
   // NOVEMBER 2026
   {
     slug: 'november-2026',
-    isCurrent: true,
+    isCurrent: false,
     monthLabel: 'November 2026',
     editionTag: 'Sports · Entertainment · IP · Capital',
     publishedDate: '2026-11-29',
